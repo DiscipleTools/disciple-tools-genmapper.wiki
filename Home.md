@@ -29,17 +29,18 @@ parts of the network.
 - Requires the user role of Administrator.
 - No further configuration required.
 
-## Contribution
-
-Contributions welcome. You can report issues and bugs in the
-[Issues](https://github.com/DiscipleTools/disciple-tools-genmapper/issues) section of the repo. You can present ideas
-in the [Discussions](https://github.com/DiscipleTools/disciple-tools-genmapper/discussions) section of the repo. And
-code contributions are welcome using the [Pull Request](https://github.com/DiscipleTools/disciple-tools-genmapper/pulls)
-system for git. For a more details on contribution see the
-[contribution guidelines](https://github.com/DiscipleTools/disciple-tools-genmapper/blob/master/CONTRIBUTING.md).
-
 
 ## Screenshots
 
+Here is a sample of the mapping visualization. 
+
 ![sample gen map](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-genmapper/master/documentation/genmapper-1.png)
+
+Here is the menu added to the metrics section.
+
+![sample gen map](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-genmapper/master/documentation/genmapper-2.png)
+
+Here is the filtering at to the top of the maps.
+
+![sample gen map](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-genmapper/master/documentation/genmapper-3.png)
 
